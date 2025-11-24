@@ -413,8 +413,7 @@ cypress/
     monkey.cy.ts/
         monkey/ (25+ capturas)
  videos/
-    
-
+    monkey.cy.ts.mp4 (Video completo)
  support/
      e2e.ts (Configuración global)
 ```
