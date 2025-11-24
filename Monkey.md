@@ -147,41 +147,12 @@ avigateRandomLink)**
 
 ##  Evidencias Multimedia
 
-### Capturas de Pantalla
-```
-cypress/screenshots/monkey.cy.ts/monkey/
- after-login-*.png (Login exitoso)
- proveedores/
-    start-*.png
-    step-50-*.png
-    step-100-*.png
-    completed-*.png
- vendedores/
-    start-*.png
-    step-50-*.png
-    step-100-*.png
-    completed-*.png
- productos/
-    start-*.png
-    step-50-*.png
-    step-100-*.png
-    completed-*.png
- planes-venta/
-    start-*.png
-    step-50-*.png
-    step-100-*.png
-    completed-*.png
- pedidos/
-     start-*.png
-     step-50-*.png
-     step-100-*.png
-     completed-*.png
-```
 
 ### Video
-- **Archivo**: cypress/videos/monkey.cy.ts.mp4
-- **Duración**: Completa ejecución de las 500 acciones
-- **Utilidad**: Reproducción visual de todas las interacciones para análisis detallado
+
+https://github.com/user-attachments/assets/7864663e-dae3-473f-93a5-45b05cf11b2b
+
+
 
 ---
 
